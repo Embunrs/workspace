@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="loginstyle.css" type="text/css">
+  </head>
+  <body>
+    <section class="overlay">
+			<h1>LOGIN</h1>
+      <form action="frontpage.html" method="GET" id="loginForm">
+        <br>
+        <label for="username">Username:</label>
+        <br>
+				<input id="username" name="username" type="text" required minlength="3" maxlength="15">
+        <br>
+        <label for="pw">Password:</label>
+        <br>
+        <!--Add the pattern attribute to the input below-->
+				<input id="pw" name="pw" type="password" required minlength="4" maxlength="15">
+        <br>
+        <input type="submit" value="Submit">
+      </form>
+      <p id="message"></p>
+    </section>
+    <script src="verifpw.js"></script>
+  </body>
+</html>
